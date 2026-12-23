@@ -64,7 +64,7 @@ WHERE dept_name LIKE '%  %'
 -- there are no extra spaces in the middle.
 
 
--- 1. Total Recorded & Active Employees
+-- Total Recorded & Active Employees
 SELECT COUNT(DISTINCT emp_id) active_employees
 FROM employees
 WHERE `status` = 'active';
