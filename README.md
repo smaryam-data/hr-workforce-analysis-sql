@@ -19,3 +19,8 @@ I used a `LEFT JOIN` and `IS NULL` filter to isolate the 3 unmatched active empl
 - Only **397** mapped active employees are included in the department breakdown.
 - **Customer Success** has the highest active headcount (41 employees, 10.33%).
 - **Design** and **Product** are tied for the fewest active employees (19 employees each).
+
+## Recommendations
+- Coordinate with the HR team to check and update the `dept_id` for Surya Hartono, Rama Halim, and Bagus Yulianto so department headcount reports are 100% accurate.
+- Add a `FOREIGN KEY` constraint on the `dept_id` column in the `employees` table so the system rejects invalid department IDs and prevents similar data errors in the future.
+- Review the workload in each department alongside company business targets, as these numbers serve as a useful basis for HR capacity planning.
