@@ -1,5 +1,5 @@
 # hr-workforce-analysis-sql
-Exploratory HR analysis using MySQL on `employees` and `departments` tables, focusing on data validation, active headcount, and department distribution.
+Exploratory HR analysis using MySQL on a public HR dataset from [Ngulik Data](https://ngulikdata.com/datasets/adyaraksa-hr) (`employees` and `departments` tables), focusing on data validation, active headcount, and department distribution.
 
 ## Data Cleaning & Validation
 - Verified there are no duplicate or NULL values in `emp_id`.
